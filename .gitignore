@@ -1,0 +1,18 @@
+
+# Java compiled files
+*.class
+bin/
+build/
+target/
+
+# Eclipse temporary files
+.metadata/
+*.log
+
+# Database credentials
+db.properties
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
